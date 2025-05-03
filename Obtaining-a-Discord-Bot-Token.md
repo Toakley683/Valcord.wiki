@@ -8,6 +8,7 @@ This can be obtained from [Discords Website](https://discord.com/developers/appl
 
 Step by step:
 
+----------
 > - Go to URL: 'https://discord.com/developers/applications' <br><br>
 > - Top right, click the '**New Application**' button <br><br>
 > - When creating the application you can name it whatever you would like <br><br>
@@ -19,3 +20,4 @@ and
 > - And under `TOKEN` at the top of the webpage, click `Reset Token` and confirm you want to reset it `(You may have to do 2FA Authentication)`
 >    ### ```ABSOLUTELY NEVER GIVE OUT THIS BOT TOKEN``` <br><br>
 > - You can now click `"Copy"` and paste it into the input field on the Valcord setup!
+--------
