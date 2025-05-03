@@ -1,1 +1,1 @@
-t
+Discord Bot Token
