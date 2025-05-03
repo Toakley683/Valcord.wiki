@@ -11,7 +11,7 @@ Step by step:
 ----------
 > - Go to URL: 'https://discord.com/developers/applications' <br><br>
 > - Top right, click the '**New Application**' button <br><br>
-> - When creating the application you can name it whatever you would like, I named it "Valcord" <br><br>
+> - When creating the application you can name it whatever you would like, I named it "**Valcord**" <br><br>
 > - Agree to 
 [Discord's developer TOS](https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service)
 and 
