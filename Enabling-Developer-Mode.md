@@ -16,6 +16,6 @@ Step by step:
 ![image](https://github.com/user-attachments/assets/c210c553-98bf-4fb2-9cde-7ce93f96c948)<br><br>
 > - Congratulations, you have enabled `Developer Mode`!<br><br>
 
-### - If you have any problems, feel free to send me a message on Discord! (Username: **toakley682**)
+## - If you have any problems, feel free to send me a message on Discord! (Username: **toakley682**)
 
 ----------
