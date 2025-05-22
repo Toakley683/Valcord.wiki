@@ -1,4 +1,4 @@
-### Updating your Valcord Instnace
+### Updating your Valcord Instance
 
 You will need to update your Valcord every now and then. It will automatically detect updates within your System Tray
 
