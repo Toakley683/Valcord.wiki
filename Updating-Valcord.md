@@ -5,8 +5,6 @@ You will need to update your Valcord every now and then. It will automatically d
 E.G.<br>
 ![image](https://github.com/user-attachments/assets/d81b4c61-9135-4163-bcca-06b0df2c46dc)
 
-<br><br>
-
 Step by step:
 
 ----------
