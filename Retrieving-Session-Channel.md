@@ -30,9 +30,9 @@ Step by step:
 > - You can now right click on your `session` channel, and click `Copy Channel ID` <br><br>
 > ![image](https://github.com/user-attachments/assets/9419125b-150c-4ce7-8d07-c3292198ac4d) <br><br>
 > ## If this does not show up, you **DO NOT** have `Developer Mode` enabled
-> - ### You may now copy that code into your popup window for `ServerID`
-> ![image](https://github.com/user-attachments/assets/ac5dc4c5-8499-4599-8ae8-c23b1357a7f6)
-> - ### Congratulations! You've now successfully set your `ServerID`
+> - ### You may now copy that code into your popup window for `Session ChannelID`
+> ![image](https://github.com/user-attachments/assets/18c18f7a-02f0-4ce8-a201-c8ed725c60d2)
+> - ### Congratulations! You've now successfully set your `Session ChannelID`
 - ## If you have any problems, feel free to send me a message on Discord! (Username: toakley682)
 
 
