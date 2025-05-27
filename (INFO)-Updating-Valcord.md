@@ -13,7 +13,8 @@ Step by step:
 > 
 > - ### You will need to re-run the .EXE file <br><br>
 > ![image](https://github.com/user-attachments/assets/ae6312d7-d977-4566-afaa-5ab323d7f1f9) <br><br>
-> - ### If you get an error like this, **MAKE SURE YOU DON'T HAVE AN INSTANCE ALREADY RUNNING**
+> - ### If you get an error like this, **MAKE SURE YOU DON'T HAVE AN INSTANCE ALREADY RUNNING** <br><br>
+> ![image](https://github.com/user-attachments/assets/b32df04e-fb82-4bec-be94-ffa22147c3aa) <br><br>
 > - ### Once ran, the program will automatically remove the old version
 > - ### Congratulations you have updated your program!
 ----------
